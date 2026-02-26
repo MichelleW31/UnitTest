@@ -4,7 +4,7 @@
   "description": "Learning unit test",
   "main": "src/babySitter.js",
   "dependencies": {
-    "jasmine": "^3.4.0"
+    "jasmine": "^3.6.1"
   },
   "devDependencies": {},
   "scripts": {
